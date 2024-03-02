@@ -129,7 +129,11 @@ public class SaddlePoints {
      * @return An array of the smallest values in each row.
      */
     int[] smallestValues(int[][] array) {
-        return null;
+        int[] smallestValues = new int[array.length];
+        for (int row = 0; row < array.length; row++) {
+            smallestValues[row] = smallest(array[row]);
+        }
+        return smallestValues;
     }
 
 
