@@ -90,10 +90,33 @@ public class SaddlePointsTest {
         assertArrayEquals("Smallest values in each row of a rectangular array are incorrect", expectedSmallestValues2, sp.smallestValues(array2));
     }
 
-//    @Test
-//    public void hasSaddlePoint() {
-//    }
-//
+    @Test
+    public void hasSaddlePoint() {
+        // Test case 1: Matrix with a saddle point
+        int[][] matrixWithSaddlePoint = {
+                {1, 2, 3},
+                {4, 5, 6},
+                {7, 5, 9}
+        };
+        assertTrue("Expected to find a saddle point", sp.hasSaddlePoint(matrixWithSaddlePoint));
+
+        // Test case 2: Matrix without a saddle point
+        int[][] matrixWithoutSaddlePoint = {
+                {1, -2, 3},
+                {-6, 5, -4},
+                {7, -8, 9}
+        };
+        assertFalse("Expected not to find a saddle point", sp.hasSaddlePoint(matrixWithoutSaddlePoint));
+
+        // Test case 3: Matrix where every element is the same
+        int[][] uniformMatrix = {
+                {2, 2, 2},
+                {2, 2, 2},
+                {2, 2, 2}
+        };
+        assertTrue("Expected to find a saddle point in a uniform matrix", sp.hasSaddlePoint(uniformMatrix));
+    }
+
 //    @Test
 //    public void saddlePointRow() {
 //    }
