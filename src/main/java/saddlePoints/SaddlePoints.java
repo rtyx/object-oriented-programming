@@ -49,9 +49,9 @@ public class SaddlePoints {
     void printArray(int[][] array) {
         for (int[] row : array) {
             for (int value : row) {
-                System.out.print(value + "\t"); // Use "\t" for tab-separated values
+                System.out.printf("%4d", value);
             }
-            System.out.println(); // New line after each row
+            System.out.println();
         }
     }
 
