@@ -75,7 +75,15 @@ public class SaddlePoints {
      * @return The largest value in the array.
      */
     int largest(int[] array) {
-        return Integer.MIN_VALUE;
+        int max = Integer.MIN_VALUE;
+
+        for (int value : array) {
+            if (value > max) {
+                max = value;
+            }
+        }
+
+        return max;
     }
 
     /**
