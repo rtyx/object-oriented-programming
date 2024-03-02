@@ -69,11 +69,27 @@ public class SaddlePointsTest {
         int[] expectedLargestValues2 = {10, 15, 9};
         assertArrayEquals("Largest values in each column of a rectangular array are incorrect", expectedLargestValues2, sp.largestValues(array2));
     }
-//
-//    @Test
-//    public void smallestValues() {
-//    }
-//
+
+    @Test
+    public void smallestValues() {
+        int[][] array = {
+                {1, 2, 3, 10},
+                {4, 5, 6, 11},
+                {7, 8, 9, 12}
+        };
+        int[] expectedSmallestValues = {1, 4, 7};
+        assertArrayEquals("Smallest values in each row are incorrect", expectedSmallestValues, sp.smallestValues(array));
+
+        int[][] array2 = {
+                {10, -2, 3},
+                {4, 15, -6},
+                {7, 8, 9},
+                {1, 12, 5}
+        };
+        int[] expectedSmallestValues2 = {-2, -6, 7, 1};
+        assertArrayEquals("Smallest values in each row of a rectangular array are incorrect", expectedSmallestValues2, sp.smallestValues(array2));
+    }
+
 //    @Test
 //    public void hasSaddlePoint() {
 //    }
