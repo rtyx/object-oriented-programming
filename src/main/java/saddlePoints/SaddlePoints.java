@@ -93,7 +93,15 @@ public class SaddlePoints {
      * @return The smallest value in the array.
      */
     int smallest(int[] array) {
-        return Integer.MAX_VALUE;
+        int min = Integer.MAX_VALUE;
+
+        for (int value : array) {
+            if (value < min) {
+                min = value;
+            }
+        }
+
+        return min;
     }
 
     /**
