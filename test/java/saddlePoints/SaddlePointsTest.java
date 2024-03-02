@@ -1,10 +1,10 @@
 package saddlePoints;
 
-import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 
-import static org.junit.Assert.*;
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertTrue;
 
 public class SaddlePointsTest {
     private SaddlePoints sp;
@@ -36,37 +36,36 @@ public class SaddlePointsTest {
             }
         }
     }
-    }
 
-    @Test
-    public void largest() {
-    }
+//    @Test
+//    public void largest() {
+//    }
+//
+//    @Test
+//    public void smallest() {
+//    }
+//
+//    @Test
+//    public void largestValues() {
+//    }
+//
+//    @Test
+//    public void smallestValues() {
+//    }
+//
+//    @Test
+//    public void hasSaddlePoint() {
+//    }
+//
+//    @Test
+//    public void saddlePointRow() {
+//    }
+//
+//    @Test
+//    public void saddlePointColumn() {
+//    }
 
-    @Test
-    public void smallest() {
-    }
-
-    @Test
-    public void largestValues() {
-    }
-
-    @Test
-    public void smallestValues() {
-    }
-
-    @Test
-    public void hasSaddlePoint() {
-    }
-
-    @Test
-    public void saddlePointRow() {
-    }
-
-    @Test
-    public void saddlePointColumn() {
-    }
-
-    private int[] setupArray(int elements){
-
-    }
+//    private int[] setupArray(int elements){
+//
+//    }
 }
