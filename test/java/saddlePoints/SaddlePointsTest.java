@@ -10,7 +10,7 @@ public class SaddlePointsTest {
 
     @Before
     public void setUp() throws Exception {
-         sp = new SaddlePoints(); // create an instance variable
+        sp = new SaddlePoints(); // create an instance variable
     }
 
     @Test
@@ -98,6 +98,7 @@ public class SaddlePointsTest {
                 {4, 5, 6},
                 {7, 5, 9}
         };
+        sp.printArray(matrixWithSaddlePoint);
         assertTrue("Expected to find a saddle point", sp.hasSaddlePoint(matrixWithSaddlePoint));
 
         // Test case 2: Matrix without a saddle point
@@ -117,10 +118,33 @@ public class SaddlePointsTest {
         assertTrue("Expected to find a saddle point in a uniform matrix", sp.hasSaddlePoint(uniformMatrix));
     }
 
-//    @Test
-//    public void saddlePointRow() {
-//    }
-//
+    @Test
+    public void saddlePointRow() {
+        // Test case 1: Matrix with a saddle point
+        int[][] matrixWithSaddlePoint = {
+                {1, 2, 3},
+                {4, 5, 6},
+                {7, 5, 9}
+        };
+        assertEquals("Saddle point row index is incorrect", 2, sp.saddlePointRow(matrixWithSaddlePoint));
+
+        // Test case 2: Matrix without a saddle point
+        int[][] matrixWithoutSaddlePoint = {
+                {1, -2, 3},
+                {-6, 5, -4},
+                {7, -8, 9}
+        };
+        assertEquals("Saddle point row index is incorrect", -1, sp.saddlePointRow(matrixWithoutSaddlePoint));
+
+        // Test case 3: Matrix where every element is the same
+        int[][] uniformMatrix = {
+                {2, 2, 2},
+                {2, 2, 2},
+                {2, 2, 2}
+        };
+        assertEquals("Saddle point row index is incorrect", 0, sp.saddlePointRow(uniformMatrix));
+    }
+
 //    @Test
 //    public void saddlePointColumn() {
 //    }
