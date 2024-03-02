@@ -98,7 +98,6 @@ public class SaddlePointsTest {
                 {4, 5, 6},
                 {7, 5, 9}
         };
-        sp.printArray(matrixWithSaddlePoint);
         assertTrue("Expected to find a saddle point", sp.hasSaddlePoint(matrixWithSaddlePoint));
 
         // Test case 2: Matrix without a saddle point
