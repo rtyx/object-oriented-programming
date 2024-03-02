@@ -19,7 +19,26 @@ public class SaddlePoints {
      * one without a saddle point.
      */
     void run() {
+        boolean foundWithSaddlePoint = false;
+        boolean foundWithoutSaddlePoint = false;
 
+        while (!foundWithSaddlePoint || !foundWithoutSaddlePoint) {
+            int rows = 2 + random.nextInt(4);
+            int cols = 2 + random.nextInt(4);
+            int[][] array = createRandomArray(rows, cols, -10, 10);
+
+            boolean hasSaddlePoint = hasSaddlePoint(array);
+
+            if (hasSaddlePoint) {
+                foundWithSaddlePoint = true;
+            } else {
+                foundWithoutSaddlePoint = true;
+            }
+
+            printArray(array);
+            printArrayInfo(array);
+            System.out.println();
+        }
     }
 
     /**
