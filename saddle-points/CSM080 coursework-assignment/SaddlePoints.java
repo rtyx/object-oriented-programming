@@ -9,6 +9,9 @@ import java.util.Random;
  * @author PUT YOUR NAME HERE
  */
 public class SaddlePoints {
+
+    private final Random random = new Random();
+
     /**
      * Creates arrays various sizes (including some 2x2 arrays and some larger),
      * fills them with random values, and prints each array and information about
