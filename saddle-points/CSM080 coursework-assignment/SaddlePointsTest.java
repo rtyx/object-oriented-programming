@@ -16,6 +16,26 @@ public class SaddlePointsTest {
 
     @Test
     public void createRandomArray() {
+        int numberOfRows = 4;
+        int numberOfColumns = 5;
+        int minValue = 1;
+        int maxValue = 10;
+
+        int[][] generatedArray = sp.createRandomArray(numberOfRows, numberOfColumns, minValue, maxValue);
+
+        // Check if the dimensions are correct
+        assertEquals("Array does not have the correct number of rows", numberOfRows, generatedArray.length);
+        for (int[] row : generatedArray) {
+            assertEquals("Array does not have the correct number of columns", numberOfColumns, row.length);
+        }
+
+        // Check if every element is within the specified range
+        for (int[] row : generatedArray) {
+            for (int value : row) {
+                assertTrue("Array contains values outside of the specified range", value >= minValue && value <= maxValue);
+            }
+        }
+    }
     }
 
     @Test
