@@ -43,7 +43,13 @@ public class SaddlePoints {
      * @param array The array to be checked.
      */
     void printArrayInfo(int[][] array) {
-
+        if (hasSaddlePoint(array)) {
+            int row = saddlePointRow(array);
+            int col = saddlePointColumn(array);
+            System.out.println("Saddle point found at row " + row + ", column " + col + " with value " + array[row][col]);
+        } else {
+            System.out.println("No saddle point found in the array.");
+        }
     }
 
     /**
