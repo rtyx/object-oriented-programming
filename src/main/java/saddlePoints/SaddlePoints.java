@@ -193,7 +193,6 @@ public class SaddlePoints {
      * @param array An array containing one or more saddle points.
      * @return The lowest-numbered column containing a saddle point.
      */
-
     int saddlePointColumn(int[][] array) {
         int[] smallestInRows = smallestValues(array);
         int[] largestInColumns = largestValues(array);
