@@ -3,8 +3,7 @@ package saddlePoints;
 import org.junit.Before;
 import org.junit.Test;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertTrue;
+import static org.junit.Assert.*;
 
 public class SaddlePointsTest {
     private SaddlePoints sp;
@@ -51,9 +50,25 @@ public class SaddlePointsTest {
         assertEquals("Smallest value in an array with negative numbers is incorrect", -20, sp.smallest(new int[]{-10, -3, -2, -20}));
     }
 
-//    @Test
-//    public void largestValues() {
-//    }
+    @Test
+    public void largestValues() {
+        int[][] array = {
+                {1, 2, 3, 10},
+                {4, 5, 6, 11},
+                {7, 8, 9, 12}
+        };
+        int[] expectedLargestValues = {7, 8, 9, 12};
+        assertArrayEquals("Largest values in each column are incorrect", expectedLargestValues, sp.largestValues(array));
+
+        int[][] array2 = {
+                {10, -2, 3},
+                {4, 15, -6},
+                {7, 8, 9},
+                {1, 12, 5}
+        };
+        int[] expectedLargestValues2 = {10, 15, 9};
+        assertArrayEquals("Largest values in each column of a rectangular array are incorrect", expectedLargestValues2, sp.largestValues(array2));
+    }
 //
 //    @Test
 //    public void smallestValues() {
