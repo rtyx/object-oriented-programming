@@ -111,7 +111,15 @@ public class SaddlePoints {
      * @return An array of the largest values in each column.
      */
     int[] largestValues(int[][] array) {
-        return null;
+        int[] largestValues = new int[array[0].length];
+        for (int col = 0; col < array[0].length; col++) {
+            int[] columnArray = new int[array.length];
+            for (int row = 0; row < array.length; row++) {
+                columnArray[row] = array[row][col];
+            }
+            largestValues[col] = largest(columnArray);
+        }
+        return largestValues;
     }
 
     /**
