@@ -49,10 +49,18 @@ public class SaddlePoints {
      * @param numberOfColumns The number of columns desired.
      * @param minValue        The smallest number allowable in the array.
      * @param maxValue        The largest number allowable in the array.
-     * @return
+     * @return An array of the desired size filled with random values in the specified range.
      */
     int[][] createRandomArray(int numberOfRows, int numberOfColumns, int minValue, int maxValue) {
-        return null;
+        int[][] array = new int[numberOfRows][numberOfColumns];
+
+        for (int i = 0; i < numberOfRows; i++) {
+            for (int j = 0; j < numberOfColumns; j++) {
+                array[i][j] = minValue + random.nextInt(maxValue - minValue + 1);
+            }
+        }
+
+        return array;
     }
 
     /**
