@@ -82,6 +82,14 @@ public class SaddlePoints {
      * @return An array of the desired size filled with random values in the specified range.
      */
     int[][] createRandomArray(int numberOfRows, int numberOfColumns, int minValue, int maxValue) {
+        if (numberOfRows <= 0 || numberOfColumns <= 0) {
+            throw new IllegalArgumentException("Number of rows and columns must be positive.");
+        }
+
+        if (minValue > maxValue) {
+            throw new IllegalArgumentException("Minimum value cannot be greater than maximum value.");
+        }
+
         int[][] array = new int[numberOfRows][numberOfColumns];
 
         for (int i = 0; i < numberOfRows; i++) {
