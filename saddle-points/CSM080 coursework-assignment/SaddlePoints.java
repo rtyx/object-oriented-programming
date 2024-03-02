@@ -28,7 +28,12 @@ public class SaddlePoints {
      * @param array The array to be printed.
      */
     void printArray(int[][] array) {
-
+        for (int[] row : array) {
+            for (int value : row) {
+                System.out.print(value + "\t"); // Use "\t" for tab-separated values
+            }
+            System.out.println(); // New line after each row
+        }
     }
 
     /**
