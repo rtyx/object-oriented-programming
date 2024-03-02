@@ -44,10 +44,13 @@ public class SaddlePointsTest {
         assertEquals("Largest value in an array with negative numbers is incorrect", -2, sp.largest(new int[]{-10, -3, -2, -20}));
     }
 
-//    @Test
-//    public void smallest() {
-//    }
-//
+    @Test
+    public void smallest() {
+        assertEquals("Smallest value in the array is incorrect", 1, sp.smallest(new int[]{1, 2, 9, 4, 5}));
+        assertEquals("Smallest value in a single-element array is incorrect", -1, sp.smallest(new int[]{-1}));
+        assertEquals("Smallest value in an array with negative numbers is incorrect", -20, sp.smallest(new int[]{-10, -3, -2, -20}));
+    }
+
 //    @Test
 //    public void largestValues() {
 //    }
