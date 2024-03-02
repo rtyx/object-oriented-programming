@@ -195,6 +195,19 @@ public class SaddlePoints {
      */
 
     int saddlePointColumn(int[][] array) {
+        int[] smallestInRows = smallestValues(array);
+        int[] largestInColumns = largestValues(array);
+
+        for (int row = 0; row < array.length; row++) {
+            for (int col = 0; col < array[0].length; col++) {
+                int value = array[row][col];
+                // Check if the current element is the smallest in its row and largest in its column
+                if (value == smallestInRows[row] && value == largestInColumns[col]) {
+                    return col;
+                }
+            }
+        }
+
         return -1;
     }
 }
