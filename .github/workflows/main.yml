@@ -40,7 +40,7 @@ jobs:
 
       - name: Compile Java test code
         run: |
-          javac -d out/test/object-oriented-programming-rtyx -cp lib/*:out/production/object-oriented-programming-rtyx src/test/java/saddlePoints/*.java
+          find src/test/java -name "*.java" | xargs javac -d out/test/object-oriented-programming-rtyx -cp lib/*:out/production/object-oriented-programming-rtyx
 
       - name: Run JUnit tests
         run: |
