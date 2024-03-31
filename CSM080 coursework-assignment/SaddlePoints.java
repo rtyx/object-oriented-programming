@@ -10,7 +10,7 @@ import java.util.Random;
  */
 public class SaddlePoints {
 
-    private final Random random = new Random();
+    private final Random RANDOM = new Random();
 
     /**
      * Creates arrays various sizes (including some 2x2 arrays and some larger),
@@ -23,8 +23,8 @@ public class SaddlePoints {
         boolean foundWithoutSaddlePoint = false;
 
         while (!foundWithSaddlePoint || !foundWithoutSaddlePoint) {
-            int rows = 2 + random.nextInt(4);
-            int cols = 2 + random.nextInt(4);
+            int rows = 2 + RANDOM.nextInt(4);
+            int cols = 2 + RANDOM.nextInt(4);
             int[][] array = createRandomArray(rows, cols, -10, 10);
 
             boolean hasSaddlePoint = hasSaddlePoint(array);
@@ -94,7 +94,7 @@ public class SaddlePoints {
 
         for (int i = 0; i < numberOfRows; i++) {
             for (int j = 0; j < numberOfColumns; j++) {
-                array[i][j] = minValue + random.nextInt(maxValue - minValue + 1);
+                array[i][j] = minValue + RANDOM.nextInt(maxValue - minValue + 1);
             }
         }
 
