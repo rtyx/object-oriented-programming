@@ -170,4 +170,8 @@ public class SaddlePointsTest {
         };
         assertEquals("Saddle point column index is incorrect", 0, sp.saddlePointColumn(uniformMatrix));
     }
+
+    private int[] setupArray(int elements){
+
+    }
 }
