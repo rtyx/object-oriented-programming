@@ -195,4 +195,13 @@ public class SaddlePointsTest {
         assertArrayEquals("Smallest values in a single-column array are incorrect", expected, sp.smallestValues(array));
     }
 
+    @Test
+    public void largestWithDuplicates() {
+        assertEquals(5, sp.largest(new int[]{1, 5, 3, 5, 2}));
+    }
+
+    @Test
+    public void smallestWithDuplicates() {
+        assertEquals(1, sp.smallest(new int[]{5, 1, 3, 1, 2}));
+    }
 }
