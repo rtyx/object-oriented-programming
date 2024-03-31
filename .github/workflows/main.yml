@@ -34,8 +34,14 @@ jobs:
           java-version: '11'
           distribution: 'temurin'
 
-      - name: Build with Maven
-        run: mvn -B package --file pom.xml
+      - name: Compile Java code
+        run: |
+          javac -d out/production/object-oriented-programming-rtyx -cp lib/*:src/main/java src/main/java/saddlePoints/*.java
 
-      - name: Test with Maven
-        run: mvn test --file pom.xml
+      - name: Compile Java test code
+        run: |
+          javac -d out/test/object-oriented-programming-rtyx -cp lib/*:out/production/object-oriented-programming-rtyx src/test/java/saddlePoints/*.java
+
+      - name: Run JUnit tests
+        run: |
+          java -cp lib/*:out/production/object-oriented-programming-rtyx:out/test/object-oriented-programming-rtyx org.junit.runner.JUnitCore saddlePoints.SaddlePointsTest
