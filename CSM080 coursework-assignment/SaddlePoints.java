@@ -65,7 +65,7 @@ public class SaddlePoints {
         if (hasSaddlePoint(array)) {
             int row = saddlePointRow(array);
             int col = saddlePointColumn(array);
-            System.out.println("Saddle point found at row " + row + ", column " + col + " with value " + array[row][col]);
+            System.out.printf("Saddle point found at row %d, column %d with value %d%n", row, col, array[row][col]);
         } else {
             System.out.println("No saddle point found in the array.");
         }
