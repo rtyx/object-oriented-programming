@@ -1,5 +1,6 @@
 package saddlePoints;
 
+import java.util.Arrays;
 import java.util.Random;
 
 /**
@@ -108,15 +109,7 @@ public class SaddlePoints {
      * @return The largest value in the array.
      */
     int largest(int[] array) {
-        int max = Integer.MIN_VALUE;
-
-        for (int value : array) {
-            if (value > max) {
-                max = value;
-            }
-        }
-
-        return max;
+        return Arrays.stream(array).max().orElse(Integer.MIN_VALUE);
     }
 
     /**
@@ -126,15 +119,7 @@ public class SaddlePoints {
      * @return The smallest value in the array.
      */
     int smallest(int[] array) {
-        int min = Integer.MAX_VALUE;
-
-        for (int value : array) {
-            if (value < min) {
-                min = value;
-            }
-        }
-
-        return min;
+        return Arrays.stream(array).min().orElse(Integer.MAX_VALUE);
     }
 
     /**
@@ -162,11 +147,7 @@ public class SaddlePoints {
      * @return An array of the smallest values in each row.
      */
     int[] smallestValues(int[][] array) {
-        int[] smallestValues = new int[array.length];
-        for (int row = 0; row < array.length; row++) {
-            smallestValues[row] = smallest(array[row]);
-        }
-        return smallestValues;
+        return Arrays.stream(array).mapToInt(this::smallest).toArray();
     }
 
 
