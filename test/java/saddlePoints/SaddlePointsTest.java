@@ -175,4 +175,9 @@ public class SaddlePointsTest {
     public void createRandomArrayWithZeroRows() {
         sp.createRandomArray(0, 5, 1, 10);
     }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void createRandomArrayWithZeroColumns() {
+        sp.createRandomArray(3, 0, 1, 10);
+    }
 }
