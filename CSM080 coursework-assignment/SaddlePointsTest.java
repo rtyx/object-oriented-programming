@@ -170,4 +170,43 @@ public class SaddlePointsTest {
         };
         assertEquals("Saddle point column index is incorrect", 0, sp.saddlePointColumn(uniformMatrix));
     }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void createRandomArrayWithZeroRows() {
+        sp.createRandomArray(0, 5, 1, 10);
+    }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void createRandomArrayWithZeroColumns() {
+        sp.createRandomArray(3, 0, 1, 10);
+    }
+
+    @Test
+    public void largestValuesWithSingleRowArray() {
+        int[][] array = {{1, 2, 3}};
+        int[] expected = {1, 2, 3};
+        assertArrayEquals("Largest values in a single-row array are incorrect", expected, sp.largestValues(array));
+    }
+
+    @Test
+    public void smallestValuesWithSingleColumnArray() {
+        int[][] array = {{1}, {2}, {3}};
+        int[] expected = {1, 2, 3};
+        assertArrayEquals("Smallest values in a single-column array are incorrect", expected, sp.smallestValues(array));
+    }
+
+    @Test
+    public void largestWithDuplicates() {
+        assertEquals(5, sp.largest(new int[]{1, 5, 3, 5, 2}));
+    }
+
+    @Test
+    public void smallestWithDuplicates() {
+        assertEquals(1, sp.smallest(new int[]{5, 1, 3, 1, 2}));
+    }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void createRandomArrayWithInvalidRange() {
+        sp.createRandomArray(3, 4, 10, 1);
+    }
 }

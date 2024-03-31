@@ -209,5 +209,4 @@ public class SaddlePointsTest {
     public void createRandomArrayWithInvalidRange() {
         sp.createRandomArray(3, 4, 10, 1);
     }
-
 }
