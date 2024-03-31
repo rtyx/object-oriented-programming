@@ -187,4 +187,12 @@ public class SaddlePointsTest {
         int[] expected = {1, 2, 3};
         assertArrayEquals("Largest values in a single-row array are incorrect", expected, sp.largestValues(array));
     }
+
+    @Test
+    public void smallestValuesWithSingleColumnArray() {
+        int[][] array = {{1}, {2}, {3}};
+        int[] expected = {1, 2, 3};
+        assertArrayEquals("Smallest values in a single-column array are incorrect", expected, sp.smallestValues(array));
+    }
+
 }
