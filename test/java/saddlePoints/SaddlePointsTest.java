@@ -204,4 +204,10 @@ public class SaddlePointsTest {
     public void smallestWithDuplicates() {
         assertEquals(1, sp.smallest(new int[]{5, 1, 3, 1, 2}));
     }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void createRandomArrayWithInvalidRange() {
+        sp.createRandomArray(3, 4, 10, 1);
+    }
+
 }
